@@ -19,8 +19,8 @@
 مجموع checksumها در [dist/SHA256SUMS.txt](dist/SHA256SUMS.txt):
 
 ```
-06529d49d7349fd5788840a217fdd8db9097012719cb0d73e14881fb2616e063  DigitalDocManager-1.0.0-release.apk
-9539de210840541c644f0819c02405c0336559a03a1d07168003a1c559f684a7  DigitalDocManager-1.0.0-debug.apk
+dea3eff935e0ac5788fe4c6c7d922b27f05e0384c201a8342c6840343bff755a  DigitalDocManager-1.0.0-release.apk
+8356f7653329cf78be0a1b82a46535c091b5629ff3a323100aa7abae289d9d84  DigitalDocManager-1.0.0-debug.apk
 ```
 
 ### نصب
